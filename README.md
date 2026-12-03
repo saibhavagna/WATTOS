@@ -158,23 +158,3 @@ npm run start
 ```
 
 ---
-
-## 🎬 2-Minute Hackathon Demo Script
-
-1. **Public Landing Page (`/`)**: Show the hero headline (*"From energy data to verified action"*), the interactive operations console preview, and the 6-stage WATTOS loop.
-2. **Operator Login (`/login`)**: Click **Auto-fill** (`warden@wattos.demo` / `demo123`) and click **Sign In**.
-3. **Campus Operations / Block A Dashboard (`/dashboard`)**:
-   * Observe **1 Active Incident** on **Room A-204** with ticking absence counter (*08m 37s unattended*).
-   * Review in-app operational alert toast.
-   * Point out the **Physical Prototype** section showing sensor & controller health.
-   * Point out the **Hostel Block A — Floor 2 Operations Directory** demonstrating room $\rightarrow$ floor $\rightarrow$ building scalability.
-4. **Room Detail & Intervention (`/rooms/A-204`)**:
-   * Review Live Signals (Presence: *Not detected*, Light: *ON*, Absence: *00m 15s unattended*).
-   * Review Diagnosis: *"No detected presence while the light remained active beyond the configured threshold."*
-   * Click **SWITCH OFF LIGHT** $\rightarrow$ Confirm dialog $\rightarrow$ Observe execution spinner.
-   * Observe **INTERVENTION VERIFIED** card appear with telemetry latency (640ms) and light transition ($ON \rightarrow OFF$).
-5. **Incidents & Interventions Audit (`/incidents` & `/interventions`)**:
-   * Confirm A-204 incident is moved to **Resolved**.
-   * View verified audit log entry with operator signature and node ack.
-6. **Analytics Page (`/analytics`)**:
-   * Highlight the clear `DEMO / SIMULATED` disclaimer and operational insights (*Peak demand 18:00–21:00, Room A-204 chronic waste*).
